@@ -15,4 +15,4 @@ This module serves to abstract away the details of interacting with MyITProcess'
 
 ## Contribute
 
-You can help contribute to this project by reviewing this document [CONTRIBUTING](https://github.com/Celerium/MyITProcess-PowerShellWrapper/blob/main/CONTRIBUTING.md)
+You can help contribute to this project by reviewing this document [CONTRIBUTING](https://github.com/Celerium/MyITProcess-PowerShellWrapper/blob/main/.github/CONTRIBUTING.md)
